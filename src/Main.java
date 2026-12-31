@@ -32,7 +32,7 @@ public class Main {
         double pricePerDay = sc.nextDouble();
 
         RentalService rentalService = new RentalService(pricePerDay, pricePerHour, new BrazilTaxService());
-
+        // Upcasting de TaxService
         rentalService.processInvoice(cr);
 
         System.out.println("INVOICE:");
