@@ -49,7 +49,7 @@ public class RentalService {
             basicPayment = Math.ceil(hours) * pricePerHour;
                     // Math.ceil arendoda de horas para cima
         } else {
-            basicPayment = Math.ceil(hours) * pricePerDay;
+            basicPayment = Math.ceil(hours / 24) * pricePerDay;
         }
 
         double tax = taxService.tax(basicPayment);
